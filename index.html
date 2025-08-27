@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio-Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #0c044a;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            overflow-x: hidden;
+        }
+        nav {
+            background-color: #010b5e;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            height: 80px;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        nav ul li {
+            list-style: none;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: 0.3s ease;
+        }
+        nav ul li a:hover {
+            color: rgb(11, 46, 187);
+        }
+        .left {
+            font-size: 1.5rem;
+            font-weight: 300;
+        }
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 80px 20px;
+        }
+        .firstSection > div {
+            flex: 1 1 400px;
+            text-align: center;
+        }
+        .leftSection {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .rightSection img {
+            max-width: 100%;
+            height: auto;
+        }
+        .purple {
+            color: #b98aac;
+        }
+        #element {
+            color: #b98aac;
+        }
+        .btn button {
+            padding: 12px 20px;
+            background-color: rgb(203, 78, 139);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        .btn button:hover {
+            background-color: #a03b78;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                height: auto;
+                padding: 10px;
+            }
+            nav ul {
+                flex-direction: column;
+                margin-top: 10px;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+            .firstSection {
+                flex-direction: column;
+                text-align: center;
+            }
+            .leftSection {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">Farheen's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/project.html">Projects</a></li>
+                    <li><a href="/contact.html">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">Farheen</span>
+                <div>I am a passionate</div>
+                <span id="element"></span>
+                <div class="btn">
+                    <button onclick="window.open('https://github.com/Farheen-nawaz')">View GitHub</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="bg.png" alt="Portfolio Image">
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer','UI-UX Designer','Web Designer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+</html>

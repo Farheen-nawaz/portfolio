@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+             background-color: rgb(30, 1, 21); 
+            background-image: url(project-back.png);
+
+            /* background-image: url(project\ back.jpg); */
+            background-size: cover;
+            color: white;
+            /* overflow-y: hidden; */
+        }
+        h2{
+            text-align: center;
+        }
+        #element{
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        p{
+            font-size: 30px;
+        }
+     .proj {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            gap: 20px; /* space between items */
+            max-width: 800px;
+            margin: auto;
+            }
+
+        .project-item {
+        text-align: center;
+        }
+
+        .project-item img {
+        width: 100%;
+        max-width: 300px;
+        border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+   <h2><span id="element"></span></h2>
+ <!-- <h2>Things I've Built</h2> -->
+<div class="proj">
+  <div class="project-item">
+    <img src="landing.jpg" alt="Landing Page" height="250px">
+    <p class="land">Landing Page</p>
+  </div>
+
+
+
+   <div class="project-item">
+    <img src="tic-tac-toe.png" alt="Tic Tac Toe" height="
+    250px">
+    <p>Tic Tac Toe</p>
+  </div>
+
+    <div class="project-item">
+    <img src="portfolio.png" alt="Portfolio" height="250px">
+    <p>Portfolio</p>
+ </div>
+
+  <div class="project-item">
+    <img src="resturant2.jpg" alt="Restaurant Project" height="250px">
+    <p>Restaurant-Website</p>
+  </div>
+
+
+
+
+</div>
+
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+       <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <script>
+    var typed = new Typed('#element', {
+      strings: ['Things I have Built '],
+      typeSpeed: 50,
+    });
+  </script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <style>
+          *{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: gilroy;
+    color: white;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    overflow-x: hidden;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #0c044a;
+    /* background-image: url(cloud.jpg); */
+    background-size: cover;
+    background-position: center;
+}
+#nav{
+    display: flex;
+    align-items: center;
+
+    justify-content: space-around;
+    padding: 40px 50px;
+}
+#nav h2{
+    font-size: 30px;
+}
+#nav i{
+    font-size: 30px;
+    font-weight: 800;
+    cursor: pointer;
+}
+#full{
+    height: 100%;
+    width: 40%;
+    position: absolute;
+    background-color: rgba(58, 43, 186, 0.371);
+    top:0;
+    right: -40%;
+    /* filter: blur(30px); */
+    /* to make only background blur we use backdrop filter */
+    backdrop-filter: blur(10px);
+    padding: 150px 50px;
+}
+
+#full h4{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+#full i{
+
+    position: absolute;
+    top: 5%;
+    right: 10%;
+    background-color: #120606;
+    border-radius: 50%;
+    padding: 5px;
+    font-weight: 600;
+    font-size: 26px;
+    cursor: pointer;
+
+    }
+
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div id="nav">
+            <h2>Contact Here</h2>
+            <i class="ri-menu-3-fill"></i>
+        </div>
+        <div id="full">
+            <h4>Mail@ <img src="images.png" alt=""width="20px"/> : farheennawaz9845@gmail.com </h4>
+            <h4>Phone<img src="phone.jpg" alt="" width="20px"/>: 8658129476</h4>
+            <h4>Address : Sundarpada,BBSR,Khordha</h4>
+            <h4></h4>
+            <h4></h4>
+            <i class="ri-close-line"></i>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
